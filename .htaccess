@@ -1,0 +1,6 @@
+
+# Beget FileManager Auth rules
+#AuthName "Protected area, need authorization"
+#AuthType Basic
+#AuthUserFile /home/s/supporyn/bonus.site.org/.htpasswd
+#require valid-user
